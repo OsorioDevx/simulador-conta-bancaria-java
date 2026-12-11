@@ -1,0 +1,17 @@
+# Arquivos gerados pelo Maven e pelo compilador Java
+/target/
+/out/
+*.class
+
+# Configurações locais do IntelliJ IDEA
+/.idea/
+*.iml
+
+# Configurações locais e credenciais
+/.aws/
+.env
+.env.*
+!.env.example
+*.jks
+*.p12
+*.key
