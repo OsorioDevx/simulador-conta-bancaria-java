@@ -57,7 +57,7 @@ public class Main {
                 case "0" -> {
                     return;
                 }
-                default -> System.out.println("Opção inválida. Escolha uma opção do menu.");
+                default -> System.out.println("Opção inválida! Escolha uma opção do menu");
             }
         }
     }
@@ -67,10 +67,10 @@ public class Main {
             BigDecimal valor = interpretarValor(entrada);
             if (tipo == TipoMovimentacao.DEPOSITO) {
                 conta.depositar(valor);
-                System.out.println("Depósito realizado com sucesso.");
+                System.out.println("Depósito realizado com sucesso");
             } else {
                 conta.sacar(valor);
-                System.out.println("Saque realizado com sucesso.");
+                System.out.println("Saque realizado com sucesso");
             }
         } catch (IllegalArgumentException erro) {
             System.out.println("Operação recusada. " + erro.getMessage());
@@ -79,12 +79,12 @@ public class Main {
 
     private static BigDecimal interpretarValor(String entrada) {
         if (!entrada.matches("-?[0-9]+([,.][0-9]+)?")) {
-            throw new IllegalArgumentException("Informe um valor como 200 ou 75,50, sem separador de milhares.");
+            throw new IllegalArgumentException("Informe um valor como 200 ou 75,50, sem separador de milhares");
         }
 
         // Um único grupo de três dígitos pode ser confundido com um separador de milhares.
         if (entrada.matches("-?[1-9][0-9]{0,2}[,.][0-9]{3}")) {
-            throw new IllegalArgumentException("Valor ambíguo. Digite 1000 ou 1,00, conforme o valor desejado.");
+            throw new IllegalArgumentException("Valor ambíguo. Digite 1000 ou 1,00, conforme o valor desejado");
         }
 
         return new BigDecimal(entrada.replace(',', '.'));
