@@ -1,6 +1,6 @@
 # Simulador de Conta Bancária em Java
 
-Simulador de uma conta bancária pelo terminal. Cada execução inicia uma conta com saldo de R$ 0,00. É possível depositar, sacar, consultar o saldo e ver o extrato das operações aprovadas.
+Simulador de uma conta bancária pelo terminal, cada execução inicia uma conta com saldo de R$ 0,00. É possível depositar, sacar, consultar o saldo e ver o extrato das operações 
 
 ## Objetivos
 
